@@ -1,0 +1,85 @@
+{
+ "updated": "2026-12-12T17:31:28Z",
+ "android": [
+  {
+   "asset": "EmbyVerse.apk",
+   "slug": "",
+   "name": "Tu app (EmbyVerse)",
+   "live": {
+    "code": 53,
+    "name": "1.15.26"
+   },
+   "nueva": {
+    "code": 69,
+    "name": "1.15.42"
+   },
+   "pendiente": true,
+   "aprobada": 53
+  },
+  {
+   "asset": "EmbyVerse-allinone.apk",
+   "slug": "allinone",
+   "name": "All IN ONE",
+   "live": {
+    "code": 53,
+    "name": "1.15.26"
+   },
+   "nueva": {
+    "code": 53,
+    "name": "1.15.26"
+   },
+   "pendiente": false,
+   "aprobada": 53
+  },
+  {
+   "asset": "EmbyVerse-planetatv.apk",
+   "slug": "planetatv",
+   "name": "Planetatv",
+   "live": {
+    "code": 53,
+    "name": "1.15.26"
+   },
+   "nueva": {
+    "code": 53,
+    "name": "1.15.26"
+   },
+   "pendiente": false,
+   "aprobada": 53
+  },
+  {
+   "asset": "EmbyVerse-streampro.apk",
+   "slug": "streampro",
+   "name": "stream PRO ⭐️",
+   "live": {
+    "code": 53,
+    "name": "1.15.26"
+   },
+   "nueva": {
+    "code": 53,
+    "name": "1.15.26"
+   },
+   "pendiente": false,
+   "aprobada": 53
+  }
+ ],
+ "tv": {
+  "live": {
+   "name": "1.2.24"
+  },
+  "nueva": {
+   "name": "1.2.25"
+  },
+  "pendiente": true,
+  "aprobada": "1.2.24"
+ },
+ "pc": {
+  "live": {
+   "name": "1.2.24"
+  },
+  "nueva": {
+   "name": "1.2.25"
+  },
+  "pendiente": true,
+  "aprobada": "1.2.24"
+ }
+}

@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinoverse · El reproductor premium para tu Emby y Jellyfin</title>
+<meta name="description" content="Kinoverse: tu cine en todas tus pantallas. Reproductor premium para tu servidor Emby o Jellyfin y tus listas IPTV. 7 días gratis.">
+<meta property="og:title" content="Kinoverse · Tu cine, en todas tus pantallas">
+<meta property="og:description" content="El reproductor premium para tu servidor Emby o Jellyfin y tus listas IPTV. 7 días gratis.">
+<meta property="og:image" content="kinoverse.png">
+<meta name="theme-color" content="#070A16">
+<link rel="canonical" href="https://eversetv.com/kino/">
+<meta property="og:url" content="https://eversetv.com/kino/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","name":"EverseTV","alternateName":["Everse","Kinoverse"],"url":"https://eversetv.com/"},
+ {"@type":"SoftwareApplication","name":"Kinoverse","alternateName":["Kino","Kinoverse Premium"],"applicationCategory":"MultimediaApplication","operatingSystem":"Android, Android TV, Fire TV","url":"https://eversetv.com/kino/","description":"Reproductor premium para tu servidor Emby o Jellyfin y tus listas IPTV. No incluye contenido.","offers":{"@type":"Offer","price":"0","priceCurrency":"MXN"},"publisher":{"@type":"Organization","name":"EverseTV"}},
+ {"@type":"SoftwareApplication","name":"Everse","alternateName":["EverseTV","Everse TV"],"applicationCategory":"MultimediaApplication","operatingSystem":"Android, Android TV, Fire TV, Tizen, webOS, Windows","url":"https://eversetv.com/","description":"Reproductor de listas IPTV (Xtream y M3U). No incluye contenido.","offers":{"@type":"Offer","price":"0","priceCurrency":"MXN"}},
+ {"@type":"SoftwareApplication","name":"Shoganyam","applicationCategory":"BookApplication","operatingSystem":"Android, iOS","description":"Lee tus libros con su propia banda sonora."}]}</script>
+<link rel="icon" href="kinoverse.png">
+<link rel="stylesheet" href="mock.css?v=202612100028">
+<link rel="stylesheet" href="page.css?v=1">
+</head>
+<body>
+<nav class="top" aria-label="Principal">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="kinoverse.png" alt="" width="34" height="34">Kinoverse</a>
+    <div class="links">
+      <a href="#funciones">Funciones</a>
+      <a href="#asi-se-ve">Así se ve</a>
+      <a href="#planes">Planes</a>
+      <a href="#activar">Activar</a>
+      <a href="#instalar">Instalar</a>
+      <details class="apps">
+        <summary>Conoce nuestras apps</summary>
+        <div class="menu">
+          <div class="hd">Nuestras apps</div>
+          <a href="../"><span class="allapps">▦</span><span><b>Todas las apps</b><small>Inicio de EverseTV</small></span></a>
+          <a href="../kino/"><img src="kinoverse.png" alt=""><span><b>Kinoverse</b><small>Tu servidor Emby o Jellyfin con interfaz de cine</small></span></a>
+          <a href="../everse/"><img src="everse.png" alt=""><span><b>Everse</b><small>Reproductor de listas IPTV para todas tus pantallas</small></span></a>
+          <a href="../shoganyam/"><img src="shoganyam.png" alt=""><span><b>Shoganyam</b><small>Lee libros con su propia banda sonora</small></span></a>
+        </div>
+      </details>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="inicio">
+  <div class="hero">
+    <div>
+      <span class="kick">Emby + Jellyfin + IPTV · al mismo tiempo</span>
+      <h1>Tu cine, <span class="grad">en todas tus pantallas</span></h1>
+      <p class="only"><b>Kinoverse es solo un reproductor.</b> No incluye películas, series ni canales: tú conectas tu propio servidor o lista.</p>
+      <p class="lead">Kinoverse convierte tu servidor Emby o Jellyfin y tus listas IPTV en una experiencia de cine:
+        portadas grandes, Top 10, sagas, perfiles y control total desde tu celular.</p>
+      <div class="cta">
+        <a class="btn" href="#instalar">Instalar Kinoverse · 7 días gratis</a>
+        <a class="btn ghost" href="probar/">▶ Pruébala en línea</a>
+        <a class="btn ghost" href="#asi-se-ve">Así se ve</a>
+      </div>
+      <div class="trust"><span>Celular y tableta</span><span>Android TV y Fire TV</span><span>Hasta 5 equipos</span></div>
+    </div>
+    <div class="stage">
+      <div class="glow"></div>
+      <div class="mk mk-tv" data-mock="home" role="img" aria-label="Kinoverse en una TV: pantalla de inicio"></div>
+      <div class="mk mk-phone" data-mock="phone" data-look="medianoche" role="img" aria-label="Kinoverse en un celular"></div>
+    </div>
+  </div>
+
+  <div class="wall" aria-hidden="true">
+    <div class="wrow" data-wall="0"></div>
+    <div class="wrow rev" data-wall="12"></div>
+  </div>
+  <p class="center wall-cap">Imágenes ilustrativas: en tu app verás las portadas de tu propia biblioteca.</p>
+
+  <div class="trio">
+    <div class="trio-t"><span class="kick">Solo en Kinoverse Premium</span><h2>Emby, Jellyfin e IPTV <span class="grad">al mismo tiempo</span></h2>
+      <p>No cambies de app: conecta tu servidor Emby, tu servidor Jellyfin y tus listas IPTV y úsalos juntos, en una sola app y con una sola cuenta.</p></div>
+    <div class="trio-i"><span><b>Emby</b>tu servidor</span><i>+</i><span><b>Jellyfin</b>tu servidor</span><i>+</i><span><b>IPTV</b>Xtream y M3U</span></div>
+  </div>
+
+  <section id="instalar">
+    <div class="center">
+      <span class="kick">Instalación</span>
+      <h2>Instala Kinoverse en 2 minutos</h2>
+      <p>Elige tu equipo y sigue los pasos. Se hace una sola vez.</p>
+    </div>
+    <div class="guide">
+      <div class="g-label">1. Tu equipo</div>
+      <div class="g-pick" role="tablist" aria-label="Tu equipo">
+        <button role="tab" id="g-tab-cel" aria-controls="g-cel" aria-selected="true" data-g="cel"><b>Celular o tableta</b><small>Android</small></button>
+        <button role="tab" id="g-tab-atv" aria-controls="g-atv" aria-selected="false" data-g="atv" tabindex="-1"><b>Android TV</b><small>TV con Android o Google TV</small></button>
+        <button role="tab" id="g-tab-fire" aria-controls="g-fire" aria-selected="false" data-g="fire" tabindex="-1"><b>Fire TV</b><small>Fire TV Stick o Fire TV</small></button>
+      </div>
+      <div class="g-label">2. Sigue los pasos</div>
+      <div class="g-card" role="tabpanel" id="g-cel" aria-labelledby="g-tab-cel">
+        <h3>Celular o tableta Android · 2 minutos</h3>
+        <ol class="g-steps">
+          <li><span class="tg">Celular</span> Toca el botón para descargar Kinoverse.<br><a class="btn apk" href="#">Descargar Kinoverse</a></li>
+          <li><span class="tg">Celular</span> Abre el archivo descargado. Si Android lo pide, permite <b>«instalar apps desconocidas»</b> para tu navegador.</li>
+          <li><span class="tg">Celular</span> Toca <b>Instalar</b> y abre la app.</li>
+          <li><span class="tg">Listo</span> Agrega tu servidor Emby o Jellyfin o tu lista IPTV. Tienes <b>7 días gratis</b>.</li>
+        </ol>
+      </div>
+      <div class="g-card" role="tabpanel" id="g-atv" aria-labelledby="g-tab-atv" hidden>
+        <h3>Android TV o Google TV · 3 minutos</h3>
+        <ol class="g-steps">
+          <li><span class="tg">TV</span> Abre la tienda de apps de tu TV, busca e instala <b>Downloader</b>.</li>
+          <li><span class="tg">TV</span> En Ajustes de la TV permite <b>«instalar apps desconocidas»</b> para Downloader.</li>
+          <li><span class="tg">TV</span> Abre Downloader, escribe <b class="code">eversetv.com/kino</b> y toca <b>Descargar Kinoverse</b>.</li>
+          <li><span class="tg">TV</span> Toca <b>Instalar</b>. ¡Listo! Tienes <b>7 días gratis</b>.</li>
+        </ol>
+      </div>
+      <div class="g-card" role="tabpanel" id="g-fire" aria-labelledby="g-tab-fire" hidden>
+        <h3>Fire TV · 3 minutos</h3>
+        <ol class="g-steps">
+          <li><span class="tg">TV</span> En la tienda de Amazon busca e instala <b>Downloader</b>.</li>
+          <li><span class="tg">TV</span> Ve a Configuración › Mi Fire TV › Opciones para desarrolladores y activa <b>«Apps de origen desconocido»</b> para Downloader.</li>
+          <li><span class="tg">TV</span> Abre Downloader, escribe <b class="code">eversetv.com/kino</b> y toca <b>Descargar Kinoverse</b>.</li>
+          <li><span class="tg">TV</span> Toca <b>Instalar</b>. ¡Listo! Tienes <b>7 días gratis</b>.</li>
+        </ol>
+      </div>
+      <p class="g-note">¿Necesitas ayuda? <a href="#contacto">Escríbenos por WhatsApp</a> y te guiamos paso a paso. ¿iPhone? Por ahora Kinoverse es para Android.</p>
+    </div>
+  </section>
+
+  <section id="funciones">
+    <div class="center">
+      <span class="kick">Funciones</span>
+      <h2>Todo lo que esperas de un reproductor premium</h2>
+      <p>Pensado para la TV de la sala y para el celular. Rápido aun con bibliotecas de miles de títulos.</p>
+    </div>
+    <div class="feat">
+      <div class="f"><div class="ic">🎬</div><h3>Interfaz de cine</h3><p>Portadas enormes, Top 10, sagas, plataformas y estudios, y «Continuar viendo» en todos tus equipos.</p></div>
+      <div class="f"><div class="ic">⚡</div><h3>Carga rapidísima</h3><p>Bibliotecas de más de 25 mil películas y 8 mil series listas en segundos.</p></div>
+      <div class="f"><div class="ic">👨‍👩‍👧</div><h3>Perfiles y modo Kids</h3><p>Cada quien con su historial y sus favoritos. Los niños solo ven lo que es para ellos.</p></div>
+      <div class="f"><div class="ic">📺</div><h3>Ver en tu TV</h3><p>Manda la película a la TV por Chromecast o por Wi-Fi y controla todo desde el celular.</p></div>
+      <div class="f"><div class="ic">🎧</div><h3>Audio y subtítulos</h3><p>Elige idioma de audio, subtítulos y calidad. Salta la intro y los créditos con un botón.</p></div>
+      <div class="f"><div class="ic">🔄</div><h3>Una cuenta, todos tus equipos</h3><p>Cuenta Kinoverse: tus servidores, listas y perfiles en todos tus equipos con un código QR.</p></div>
+    </div>
+  </section>
+
+  <section id="asi-se-ve">
+    <div class="center">
+      <span class="kick">Así se ve</span>
+      <h2>Una experiencia que se siente de estreno</h2>
+      <p>Imágenes de ejemplo: los títulos y pósters son ilustrativos. En tu app verás tu propia biblioteca.</p>
+    </div>
+    <div class="gal">
+      <figure>
+        <div class="mk mk-tv" data-mock="rows" role="img" aria-label="Filas de Continuar viendo, Sagas y Plataformas en la TV"></div>
+        <figcaption>En la TV: continuar viendo, sagas y lo último agregado</figcaption>
+        <div class="mk mk-tv" data-mock="player" data-look="medianoche" style="margin-top:26px" role="img" aria-label="Reproductor con botón Saltar intro"></div>
+        <figcaption>Reproductor: audio, calidad y «Saltar intro»</figcaption>
+      </figure>
+      <div class="stack">
+        <figure><div class="mk mk-phone" data-mock="detail" data-look="rubi" role="img" aria-label="Ficha de una película en el celular"></div><figcaption>Ficha con reparto y «Más como esta»</figcaption></figure>
+        <figure><div class="mk mk-phone" data-mock="phone" data-look="esmeralda" role="img" aria-label="Inicio en el celular"></div><figcaption>Top 10 en el celular</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="estilos">
+    <div class="center">
+      <span class="kick">Premium</span>
+      <h2>5 estilos para tu servidor</h2>
+      <p>Cambia el look de tu Emby o Jellyfin cuando quieras. Pruébalos:</p>
+    </div>
+    <div class="looks" role="group" aria-label="Estilos">
+      <button aria-pressed="true" data-l="cine"><i style="background:#D9B26F"></i>Cine</button>
+      <button aria-pressed="false" data-l="platino"><i style="background:#C9CED6"></i>Platino</button>
+      <button aria-pressed="false" data-l="medianoche"><i style="background:#6FA8FF"></i>Medianoche</button>
+      <button aria-pressed="false" data-l="esmeralda"><i style="background:#3FD5A0"></i>Esmeralda</button>
+      <button aria-pressed="false" data-l="rubi"><i style="background:#E0607E"></i>Rubí</button>
+    </div>
+    <div class="lookstage"><div class="mk mk-tv" id="lookmock" data-mock="home" role="img" aria-label="Vista previa del estilo elegido"></div></div>
+  </section>
+
+  <section id="planes">
+    <div class="center">
+      <span class="kick">Planes</span>
+      <h2>Básica gratis o Premium completa</h2>
+      <p>La versión Básica está en las tiendas de apps. Premium se activa desde esta página.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <h3>Básica</h3>
+        <p>Gratis en las tiendas de apps</p>
+        <div class="price">Gratis</div>
+        <ul class="l">
+          <li>Reproductor de tu servidor Emby o Jellyfin</li>
+          <li>Un servidor a la vez</li>
+          <li>Inicio de cine con Top 10, sagas y continuar viendo</li>
+          <li>Perfiles, modo Kids y Chromecast</li>
+          <li class="no">Listas IPTV</li>
+          <li class="no">Varios servidores juntos</li>
+          <li class="no">Estilos, Multiview y extras Premium</li>
+        </ul>
+      </div>
+      <div class="plan pro">
+        <span class="badge">7 días gratis</span>
+        <h3>Premium</h3>
+        <p>Celular, tableta, Android TV y Fire TV</p>
+        <div class="price" id="price">MXN 35 <small>al mes</small><br>MXN 299 <small>al año</small></div>
+        <ul class="l">
+          <li>Emby, Jellyfin y listas IPTV (Xtream y M3U), todo junto</li>
+          <li>Varios servidores y cuentas al mismo tiempo</li>
+          <li>5 estilos de interfaz para Emby y Jellyfin</li>
+          <li>Multiview: varios canales en una sola pantalla</li>
+          <li>Ver en mi TV por Wi-Fi y control desde el celular</li>
+          <li>Descargas para ver sin internet (listas IPTV)</li>
+          <li>Cuenta Kinoverse: tus servidores y listas en todos tus equipos</li>
+          <li>Una sola cuenta para hasta 5 equipos</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="activar">
+    <div class="center">
+      <span class="kick">Activación</span>
+      <h2>Activa Premium en 4 pasos</h2>
+    </div>
+    <ol class="steps">
+      <li><b>Instala Kinoverse Premium</b><span><a id="apk" href="https://github.com/ositovela-a11y/EmbyVerseTV/releases/download/kinoverse-prueba/Kinoverse-prueba.apk">Descárgala aquí</a> en tu celular, Android TV o Fire TV. Tienes 7 días gratis.</span></li>
+      <li><b>Copia tu folio</b><span>En la app: Ajustes › Activar equipo · Mi cuenta.</span></li>
+      <li><b>Elige tu plan</b><span>Mándanos tu folio por WhatsApp, paga mensual o anual y recibe tu código.</span></li>
+      <li><b>Escribe el código</b><span>Una sola vez. Para otro equipo pide ahí mismo un código de 6 dígitos.</span></li>
+    </ol>
+  </section>
+
+  <section id="smart-tv">
+    <div class="center">
+      <span class="kick">Smart TV</span>
+      <h2>¿Tienes Smart TV Samsung o LG?</h2>
+      <p>También puedes tener nuestras apps en tu Smart TV Samsung o LG.</p>
+    </div>
+    <div class="ad-cols" style="margin-top:30px">
+      <div class="ad-col"><span class="tier">Básica · Gratis</span>
+        <h3 style="margin:2px 0 4px">Desde la tienda de tu TV</h3>
+        <ul class="l"><li>Se instala con el control, sin nada extra</li><li>Lo esencial para ver tu lista</li></ul>
+        <p><span class="soon">Muy pronto</span></p></div>
+      <div class="ad-col pro"><span class="tier">Premium · Hoy mismo</span>
+        <h3 style="margin:2px 0 4px">Desde tu celular, súper sencillo</h3>
+        <ul class="l"><li>La instalas desde tu celular, paso a paso</li><li>Te guiamos por WhatsApp</li><li>7 días gratis</li></ul>
+        <a class="btn wa" data-wa="Hola, quiero instalar la app en mi Smart TV (Samsung o LG)." href="#contacto" aria-disabled="true">Quiero instalarla en mi TV</a></div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="center">
+      <span class="kick">WhatsApp</span>
+      <h2>¿Dudas? Escríbenos</h2>
+    </div>
+    <div class="two">
+      <div class="box">
+        <h3>Información de la app</h3>
+        <p>Dudas sobre Kinoverse, la activación o tu cuenta.</p>
+        <a class="btn wa" data-wa="Hola, quiero información de la app Kinoverse." href="#contacto" aria-disabled="true">Abrir WhatsApp</a>
+      </div>
+      <div class="box">
+        <h3>Comprar un servicio</h3>
+        <p>Planes de servidor Emby o de listas IPTV.</p>
+        <a class="btn wa" data-wa="Hola, quiero comprar un servicio (Emby o IPTV)." href="#contacto" aria-disabled="true">Abrir WhatsApp</a>
+      </div>
+    </div>
+    <p id="wa-off" hidden class="center">El WhatsApp no está disponible en este momento. Vuelve a intentar más tarde.</p>
+  </section>
+
+  <section id="apps">
+    <div class="center">
+      <span class="kick">Nuestras apps</span>
+      <h2>Conoce nuestras otras apps</h2>
+    </div>
+    <div class="two">
+      <a class="box applink" href="../everse/"><div class="app"><img src="everse.png" alt=""><div><h3>Everse</h3><p>Reproductor de listas IPTV: TV en vivo con guía, películas y series.</p></div></div><span class="go">Ver Everse →</span></a>
+      <a class="box applink" href="../shoganyam/"><div class="app"><img src="shoganyam.png" alt=""><div><h3>Shoganyam</h3><p>Lee tus libros con su propia banda sonora.</p></div></div><span class="go">Ver Shoganyam →</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Kinoverse es un reproductor: no vende, aloja ni incluye películas, series ni canales. Cada quien usa su propio servidor o lista.
+    Los servicios se contratan por separado. Las imágenes de esta página son ilustrativas. · <a href="../privacidad/">Aviso de privacidad</a>
+  </div>
+</footer>
+
+<script src="mock.js?v=202612100028"></script>
+<script>
+(function () {
+  // Estilos de ejemplo
+  var bs = document.querySelectorAll('.looks button'), mk = document.getElementById('lookmock');
+  for (var i = 0; i < bs.length; i++) bs[i].addEventListener('click', function () {
+    for (var j = 0; j < bs.length; j++) bs[j].setAttribute('aria-pressed', bs[j] === this ? 'true' : 'false');
+    mk.setAttribute('data-look', this.getAttribute('data-l'));
+  });
+  // Muro y tiras de carátulas (ilustrativas)
+  var walls = document.querySelectorAll('[data-wall]');
+  for (var w = 0; w < walls.length; w++) window.kinoWall(walls[w], +walls[w].getAttribute('data-wall'), 13);
+  var strips = document.querySelectorAll('[data-strip]');
+  for (var x = 0; x < strips.length; x++) { window.kinoWall(strips[x], +strips[x].getAttribute('data-strip'), 4, true); }
+  // Apps: al tocar una se despliega lo básico y lo premium
+  var tabs = document.querySelectorAll('.apppick [role=tab]');
+  function pick(app, focus) {
+    for (var t = 0; t < tabs.length; t++) {
+      var on = tabs[t].getAttribute('data-app') === app;
+      tabs[t].setAttribute('aria-selected', on ? 'true' : 'false'); tabs[t].tabIndex = on ? 0 : -1;
+      document.getElementById('app-' + tabs[t].getAttribute('data-app')).hidden = !on;
+      if (on && focus) tabs[t].focus();
+    }
+  }
+  for (var t2 = 0; t2 < tabs.length; t2++) {
+    tabs[t2].addEventListener('click', function () { pick(this.getAttribute('data-app')); });
+    tabs[t2].addEventListener('keydown', function (e) {
+      var k = e.key, idx = [].indexOf.call(tabs, this);
+      if (k === 'ArrowRight' || k === 'ArrowDown') { e.preventDefault(); pick(tabs[(idx + 1) % tabs.length].getAttribute('data-app'), true); }
+      if (k === 'ArrowLeft' || k === 'ArrowUp') { e.preventDefault(); pick(tabs[(idx + tabs.length - 1) % tabs.length].getAttribute('data-app'), true); }
+    });
+  }
+  function fromHash() { var m = /^#app-(kinoverse|everse|shoganyam)$/.exec(location.hash); if (m) { pick(m[1]); document.getElementById('apps').scrollIntoView(); } }
+  window.addEventListener('hashchange', fromHash); fromHash();
+
+  // Guía de instalación: equipo
+  var gt = document.querySelectorAll('.g-pick [role=tab]');
+  function gPick(k, focus) { for (var y = 0; y < gt.length; y++) { var on = gt[y].getAttribute('data-g') === k;
+    gt[y].setAttribute('aria-selected', on ? 'true' : 'false'); gt[y].tabIndex = on ? 0 : -1;
+    document.getElementById('g-' + gt[y].getAttribute('data-g')).hidden = !on; if (on && focus) gt[y].focus(); } }
+  for (var z = 0; z < gt.length; z++) {
+    gt[z].addEventListener('click', function () { gPick(this.getAttribute('data-g')); });
+    gt[z].addEventListener('keydown', function (e) { var idx = [].indexOf.call(gt, this);
+      if (/Arrow(Right|Down)/.test(e.key)) { e.preventDefault(); gPick(gt[(idx + 1) % gt.length].getAttribute('data-g'), true); }
+      if (/Arrow(Left|Up)/.test(e.key)) { e.preventDefault(); gPick(gt[(idx + gt.length - 1) % gt.length].getAttribute('data-g'), true); } });
+  }
+  // En Android TV / Fire TV (por Downloader) se abre directo la guía de TV
+  if (/AFT|BRAVIA|Android TV|GoogleTV|SMART-TV/i.test(navigator.userAgent)) gPick(/AFT/.test(navigator.userAgent) ? 'fire' : 'atv');
+  var apkUrl = document.getElementById('apk').href, apks = document.querySelectorAll('a.apk');
+  for (var q2 = 0; q2 < apks.length; q2++) apks[q2].href = apkUrl;
+
+  // Cerrar el menú de apps al elegir o al tocar fuera
+  var dd = document.querySelector('details.apps');
+  document.addEventListener('click', function (e) { if (dd.open && !dd.contains(e.target)) dd.open = false; });
+  var items = dd.querySelectorAll('.menu a');
+  for (var k = 0; k < items.length; k++) items[k].addEventListener('click', function () { dd.open = false; });
+
+  // WhatsApp y precios del panel (Kinoverse); si no hay, el WhatsApp de la app principal.
+  var API = 'https://kinoverse-api.ositovela.workers.dev';
+  function phone(n) { n = String(n || '').replace(/\D/g, ''); return n.length === 10 ? '52' + n : n; }
+  function setWa(n) {
+    n = phone(n);
+    var links = document.querySelectorAll('a[data-wa]');
+    if (!n) { document.getElementById('wa-off').hidden = false; return; }
+    for (var i = 0; i < links.length; i++) {
+      links[i].href = 'https://wa.me/' + n + '?text=' + encodeURIComponent(links[i].getAttribute('data-wa'));
+      links[i].target = '_blank'; links[i].rel = 'noopener';
+      links[i].removeAttribute('aria-disabled');
+    }
+  }
+  function get(url) { return fetch(url, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
+  get(API + '/v1/info').then(function (j) {
+    if (j && j.prices) document.getElementById('price').textContent = j.prices;
+    if (j && j.whatsapp) return setWa(j.whatsapp);
+    throw 0;
+  }).catch(function () {
+    return get('../config/app.json').then(function (c) { setWa(c && c.texts && c.texts['support.whatsapp']); });
+  }).catch(function () { setWa(''); });
+})();
+</script>
+</body>
+</html>

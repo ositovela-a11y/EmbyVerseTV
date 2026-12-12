@@ -1,0 +1,72 @@
+{
+ "apps": {
+  "EmbyVerse-allinone.apk": {
+   "versionCode": 53,
+   "versionName": "1.15.26",
+   "path": "apk/EmbyVerse-allinone.apk?v=53",
+   "notes": {
+    "es": [
+     "La imagen ahora se ve completa (Ajustar), sin estirar a los actores.",
+     "\u00abModo equipos lentos\u00bb encendido de f\u00e1brica: la app va m\u00e1s fluida.",
+     "Se quit\u00f3 el aviso de vencimiento de la cuenta."
+    ],
+    "en": [
+     "The picture now shows in full (Fit), without stretching people.",
+     "\u00abSlow devices mode\u00bb on by default: the app runs smoother.",
+     "Removed the account expiry notice."
+    ]
+   }
+  },
+  "EmbyVerse-planetatv.apk": {
+   "versionCode": 53,
+   "versionName": "1.15.26",
+   "path": "apk/EmbyVerse-planetatv.apk?v=53",
+   "notes": {
+    "es": [
+     "La imagen ahora se ve completa (Ajustar), sin estirar a los actores.",
+     "\u00abModo equipos lentos\u00bb encendido de f\u00e1brica: la app va m\u00e1s fluida.",
+     "Se quit\u00f3 el aviso de vencimiento de la cuenta."
+    ],
+    "en": [
+     "The picture now shows in full (Fit), without stretching people.",
+     "\u00abSlow devices mode\u00bb on by default: the app runs smoother.",
+     "Removed the account expiry notice."
+    ]
+   }
+  },
+  "EmbyVerse-streampro.apk": {
+   "versionCode": 53,
+   "versionName": "1.15.26",
+   "path": "apk/EmbyVerse-streampro.apk?v=53",
+   "notes": {
+    "es": [
+     "La imagen ahora se ve completa (Ajustar), sin estirar a los actores.",
+     "\u00abModo equipos lentos\u00bb encendido de f\u00e1brica: la app va m\u00e1s fluida.",
+     "Se quit\u00f3 el aviso de vencimiento de la cuenta."
+    ],
+    "en": [
+     "The picture now shows in full (Fit), without stretching people.",
+     "\u00abSlow devices mode\u00bb on by default: the app runs smoother.",
+     "Removed the account expiry notice."
+    ]
+   }
+  },
+  "EmbyVerse.apk": {
+   "versionCode": 53,
+   "versionName": "1.15.26",
+   "path": "apk/EmbyVerse.apk?v=53",
+   "notes": {
+    "es": [
+     "La imagen ahora se ve completa (Ajustar), sin estirar a los actores.",
+     "\u00abModo equipos lentos\u00bb encendido de f\u00e1brica: la app va m\u00e1s fluida.",
+     "Se quit\u00f3 el aviso de vencimiento de la cuenta."
+    ],
+    "en": [
+     "The picture now shows in full (Fit), without stretching people.",
+     "\u00abSlow devices mode\u00bb on by default: the app runs smoother.",
+     "Removed the account expiry notice."
+    ]
+   }
+  }
+ }
+}
