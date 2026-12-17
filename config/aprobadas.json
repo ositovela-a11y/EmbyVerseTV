@@ -1,0 +1,11 @@
+{
+ "android": {
+  "EmbyVerse.apk": 71,
+  "EmbyVerse-allinone.apk": 53,
+  "EmbyVerse-planetatv.apk": 53,
+  "EmbyVerse-streampro.apk": 53
+ },
+ "updated": "2026-12-13T05:35:05.880Z",
+ "tv": "1.2.27",
+ "pc": "1.2.27"
+}

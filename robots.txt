@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /studio/
+Disallow: /config/
+Disallow: /a/
+
+Sitemap: https://eversetv.com/sitemap.xml

@@ -1,0 +1,76 @@
+{
+ "apps": {
+  "EmbyVerse-allinone.apk": {
+   "versionCode": 53,
+   "versionName": "1.15.26",
+   "path": "apk/EmbyVerse-allinone.apk?v=53",
+   "notes": {
+    "es": [
+     "La imagen ahora se ve completa (Ajustar), sin estirar a los actores.",
+     "\u00abModo equipos lentos\u00bb encendido de f\u00e1brica: la app va m\u00e1s fluida.",
+     "Se quit\u00f3 el aviso de vencimiento de la cuenta."
+    ],
+    "en": [
+     "The picture now shows in full (Fit), without stretching people.",
+     "\u00abSlow devices mode\u00bb on by default: the app runs smoother.",
+     "Removed the account expiry notice."
+    ]
+   }
+  },
+  "EmbyVerse-planetatv.apk": {
+   "versionCode": 53,
+   "versionName": "1.15.26",
+   "path": "apk/EmbyVerse-planetatv.apk?v=53",
+   "notes": {
+    "es": [
+     "La imagen ahora se ve completa (Ajustar), sin estirar a los actores.",
+     "\u00abModo equipos lentos\u00bb encendido de f\u00e1brica: la app va m\u00e1s fluida.",
+     "Se quit\u00f3 el aviso de vencimiento de la cuenta."
+    ],
+    "en": [
+     "The picture now shows in full (Fit), without stretching people.",
+     "\u00abSlow devices mode\u00bb on by default: the app runs smoother.",
+     "Removed the account expiry notice."
+    ]
+   }
+  },
+  "EmbyVerse-streampro.apk": {
+   "versionCode": 53,
+   "versionName": "1.15.26",
+   "path": "apk/EmbyVerse-streampro.apk?v=53",
+   "notes": {
+    "es": [
+     "La imagen ahora se ve completa (Ajustar), sin estirar a los actores.",
+     "\u00abModo equipos lentos\u00bb encendido de f\u00e1brica: la app va m\u00e1s fluida.",
+     "Se quit\u00f3 el aviso de vencimiento de la cuenta."
+    ],
+    "en": [
+     "The picture now shows in full (Fit), without stretching people.",
+     "\u00abSlow devices mode\u00bb on by default: the app runs smoother.",
+     "Removed the account expiry notice."
+    ]
+   }
+  },
+  "EmbyVerse.apk": {
+   "versionCode": 71,
+   "versionName": "1.15.44",
+   "path": "apk/EmbyVerse.apk?v=71",
+   "notes": {
+    "es": [
+     "Personalizar con nuevo dise\u00f1o: cada estilo muestra c\u00f3mo se ver\u00e1 la app.",
+     "Pel\u00edculas y series muestran de qu\u00e9 servicio son (con 2 o m\u00e1s listas o servidores).",
+     "En la TV, las carpetas de pel\u00edculas y series se agrupan (ES, EN, LAT\u2026) para que no sean tantas.",
+     "TV en vivo: \u25c0 lleva a las carpetas y \u25b6 al recuadro de vista previa; OK ah\u00ed la pone en pantalla completa.",
+     "Nombres de carpetas m\u00e1s limpios."
+    ],
+    "en": [
+     "Redesigned Customize screen: each style shows how the app will look.",
+     "Movies and series show which service they come from (with 2 or more lists or servers).",
+     "On TV, movie and series folders are grouped (ES, EN, LAT\u2026) so there are fewer.",
+     "Live TV: \u25c0 goes to folders and \u25b6 to the preview box; OK there opens full screen.",
+     "Cleaner folder names."
+    ]
+   }
+  }
+ }
+}

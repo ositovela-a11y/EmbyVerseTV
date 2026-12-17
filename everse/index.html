@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everse · Reproductor de listas IPTV para todas tus pantallas</title>
+<meta name="description" content="Everse: reproductor de listas IPTV (Xtream y M3U) con TV en vivo, guía de canales, películas y series. No incluye contenido.">
+<link rel="canonical" href="https://eversetv.com/everse/">
+<meta property="og:title" content="Everse · Reproductor de listas IPTV para todas tus pantallas">
+<meta property="og:description" content="Everse: reproductor de listas IPTV (Xtream y M3U) con TV en vivo, guía de canales, películas y series. No incluye contenido.">
+<meta property="og:url" content="https://eversetv.com/everse/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#070A16">
+<link rel="icon" href="../kino/everse.png">
+<link rel="stylesheet" href="../kino/mock.css?v=2">
+<link rel="stylesheet" href="../kino/page.css?v=2">
+<style>
+  :root { --pri: #2f9e44; --acc: #7BE52F; --bg2: #06201a; }
+  body { background-image: radial-gradient(1100px 700px at 85% -10%, rgba(71,224,90,.28), transparent 60%),
+                           radial-gradient(800px 600px at -10% 25%, rgba(43,179,255,.16), transparent 60%); }
+  .btn { background: linear-gradient(135deg, #2f9e44, #47e05a); box-shadow: 0 12px 30px rgba(71,224,90,.3); }
+  .hero-logo { width: min(320px, 70vw); height: auto; display: block; margin-bottom: 6px; }
+  .g-pick button[aria-selected="true"] { border-color: #7BE52F; }
+</style>
+</head>
+<body><nav class="top" aria-label="Principal">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="../kino/everse.png" alt="" width="34" height="34">Everse</a>
+    <div class="links">
+      <a href="#funciones">Funciones</a>
+      <a href="#planes">Planes</a>
+      <a href="#instalar">Instalar</a>
+      <a href="#contacto">Contacto</a>
+      <details class="apps">
+        <summary>Conoce nuestras apps</summary>
+        <div class="menu">
+          <div class="hd">Nuestras apps</div>
+          <a href="../"><span class="allapps">▦</span><span><b>Todas las apps</b><small>Inicio de EverseTV</small></span></a>
+          <a href="../everse/"><img src="../kino/everse.png" alt=""><span><b>Everse</b><small>TV en vivo, películas y series de tu lista</small></span></a>
+          <a href="../kino/"><img src="../kino/kinoverse.png" alt=""><span><b>Kinoverse</b><small>Tu servidor Emby o Jellyfin con interfaz de cine</small></span></a>
+          <a href="../shoganyam/"><img src="../kino/shoganyam.png" alt=""><span><b>Shoganyam</b><small>Lee libros con su propia banda sonora</small></span></a>
+        </div>
+      </details>
+    </div>
+  </div>
+</nav>
+<main class="wrap" id="inicio">
+  <div class="hero">
+    <div>
+      <img class="hero-logo" src="../kino/everse.png" alt="Everse">
+      <span class="kick">Reproductor IPTV · Xtream · M3U</span>
+      <h1>Tu TV en vivo, <span class="grad">películas y series</span> en una sola app</h1>
+      <p class="only"><b>Everse es solo un reproductor.</b> No incluye canales, películas ni series: tú agregas tu propia lista o servidor.</p>
+      <p class="lead">Rápida, ordenada y fácil de usar. Canales en vivo con guía, películas y series con portadas, favoritos y «continuar viendo».</p>
+      <div class="cta">
+        <a class="btn" href="#instalar">Instalar Everse</a>
+        <a class="btn ghost" href="probar/">▶ Pruébala en línea</a>
+        <a class="btn ghost" href="#planes">Básica y Premium</a>
+      </div>
+      <div class="trust"><span>Celular y tableta</span><span>Android TV y Fire TV</span><span>Smart TV y PC</span></div>
+    </div>
+    <div class="stage">
+      <div class="glow" style="background:radial-gradient(closest-side, rgba(71,224,90,.45), transparent)"></div>
+      <div class="mk mk-tv" data-mock="rows" data-look="esmeralda" role="img" aria-label="Everse en una TV (imagen ilustrativa)"></div>
+      <div class="mk mk-phone" data-mock="phone" data-look="esmeralda" role="img" aria-label="Everse en un celular (imagen ilustrativa)"></div>
+    </div>
+  </div>
+  <div class="wall" aria-hidden="true"><div class="wrow" data-wall="3"></div></div>
+  <p class="center wall-cap">Imágenes ilustrativas: en tu app verás el contenido de tu propia lista.</p>
+
+  <section id="funciones">
+    <div class="center"><span class="kick">Funciones</span><h2>Todo lo de tu lista, bien ordenado</h2></div>
+    <div class="feat">
+      <div class="f"><div class="ic">📺</div><h3>TV en vivo con guía</h3><p>Canales por categoría, guía de programación y cambio rápido de canal.</p></div>
+      <div class="f"><div class="ic">🎬</div><h3>Películas y series</h3><p>Portadas, sinopsis, temporadas y episodios, con «continuar viendo».</p></div>
+      <div class="f"><div class="ic">⭐</div><h3>Favoritos e historial</h3><p>Tus canales y títulos favoritos siempre a la mano.</p></div>
+      <div class="f"><div class="ic">⚡</div><h3>Rápida en cualquier equipo</h3><p>Funciona bien hasta en equipos sencillos y listas grandes.</p></div>
+      <div class="f"><div class="ic">👨‍👩‍👧</div><h3>Perfiles y modo Kids</h3><p>Cada quien con lo suyo; los niños solo ven lo infantil (Premium).</p></div>
+      <div class="f"><div class="ic">🔒</div><h3>Control de adultos</h3><p>La sección de adultos queda bloqueada con PIN.</p></div>
+    </div>
+  </section>
+
+  <section id="planes">
+    <div class="center"><span class="kick">Planes</span><h2>Básica gratis o Premium completa</h2>
+      <p>La Básica está en las tiendas de apps. La Premium la obtienes contactándonos.</p></div>
+    <div class="plans">
+      <div class="plan">
+        <h3>Básica</h3><p>Gratis en las tiendas de apps</p><div class="price">Gratis</div>
+        <ul class="l"><li>Agrega tu servidor (Xtream) o tu lista M3U</li><li>Una lista a la vez</li><li>TV en vivo con guía, películas y series</li>
+          <li>Favoritos, historial y continuar viendo</li><li>Un perfil</li><li class="no">Varias listas y perfiles</li><li class="no">Smart TV Samsung, LG y PC</li></ul>
+      </div>
+      <div class="plan pro">
+        <span class="badge">Recomendada</span>
+        <h3>Premium</h3><p>Desde esta página, al contactarnos</p>
+        <div class="price">Pregunta por WhatsApp</div>
+        <ul class="l"><li>Varias listas al mismo tiempo</li><li>Perfiles ilimitados con modo Kids</li><li>Cuenta Everse: agrega listas desde tu celular con un código QR</li>
+          <li>Instálala en tu Smart TV Samsung o LG desde el celular</li><li>Apps para Smart TV y PC con Windows</li><li>Actualizaciones automáticas</li></ul>
+        <a class="btn wa" data-wa="Hola, quiero Everse Premium." href="#contacto" aria-disabled="true" style="margin-top:16px">Quiero Everse Premium</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="instalar">
+    <div class="center"><span class="kick">Instalación</span><h2>Instala Everse en 2 minutos</h2><p>Elige tu equipo y sigue los pasos.</p></div>
+    <div class="guide">
+      <div class="g-label">1. Tu equipo</div>
+      <div class="g-pick" role="tablist" aria-label="Tu equipo" data-tabs="ge">
+        <button role="tab" aria-controls="ge-cel" aria-selected="true" data-t="cel"><b>Celular o tableta</b><small>Android</small></button>
+        <button role="tab" aria-controls="ge-atv" aria-selected="false" data-t="atv" tabindex="-1"><b>Android TV</b><small>TV con Android o Google TV</small></button>
+        <button role="tab" aria-controls="ge-fire" aria-selected="false" data-t="fire" tabindex="-1"><b>Fire TV</b><small>Fire TV Stick o Fire TV</small></button>
+      </div>
+      <div class="g-label">2. Sigue los pasos</div>
+      <div class="g-card" role="tabpanel" id="ge-cel">
+        <h3>Celular o tableta Android · 2 minutos</h3>
+        <ol class="g-steps">
+          <li><span class="tg">Celular</span> Toca el botón para descargar Everse.<br><a class="btn apk" href="../ep">Descargar Everse</a></li>
+          <li><span class="tg">Celular</span> Abre el archivo. Si Android lo pide, permite <b>«instalar apps desconocidas»</b> para tu navegador.</li>
+          <li><span class="tg">Celular</span> Toca <b>Instalar</b> y abre la app.</li>
+          <li><span class="tg">Listo</span> Escribe tu servidor, usuario y contraseña, o tu lista M3U.</li>
+        </ol>
+      </div>
+      <div class="g-card" role="tabpanel" id="ge-atv" hidden>
+        <h3>Android TV o Google TV · 3 minutos</h3>
+        <ol class="g-steps">
+          <li><span class="tg">TV</span> En la tienda de apps de tu TV instala <b>Downloader</b>.</li>
+          <li><span class="tg">TV</span> En Ajustes de la TV permite <b>«instalar apps desconocidas»</b> para Downloader.</li>
+          <li><span class="tg">TV</span> Abre Downloader, escribe <b class="code">eversetv.com/ep</b> y toca <b>Ir</b>.</li>
+          <li><span class="tg">TV</span> Toca <b>Instalar</b>. ¡Listo!</li>
+        </ol>
+      </div>
+      <div class="g-card" role="tabpanel" id="ge-fire" hidden>
+        <h3>Fire TV · 3 minutos</h3>
+        <ol class="g-steps">
+          <li><span class="tg">TV</span> En la tienda de Amazon instala <b>Downloader</b>.</li>
+          <li><span class="tg">TV</span> Configuración › Mi Fire TV › Opciones para desarrolladores: activa <b>«Apps de origen desconocido»</b> para Downloader.</li>
+          <li><span class="tg">TV</span> Abre Downloader, escribe <b class="code">eversetv.com/ep</b> y toca <b>Ir</b>.</li>
+          <li><span class="tg">TV</span> Toca <b>Instalar</b>. ¡Listo!</li>
+        </ol>
+      </div>
+      <p class="g-note">¿Smart TV Samsung o LG? <a href="#smart-tv">Mira aquí</a>. ¿PC? <a href="#contacto">Escríbenos</a> y te guiamos paso a paso desde tu celular. ¿iPhone? Muy pronto en App Store.</p>
+    </div>
+  </section>
+
+  <section id="smart-tv">
+    <div class="center">
+      <span class="kick">Smart TV</span>
+      <h2>¿Tienes Smart TV Samsung o LG?</h2>
+      <p>También puedes tener nuestras apps en tu Smart TV Samsung o LG.</p>
+    </div>
+    <div class="ad-cols" style="margin-top:30px">
+      <div class="ad-col"><span class="tier">Básica · Gratis</span>
+        <h3 style="margin:2px 0 4px">Desde la tienda de tu TV</h3>
+        <ul class="l"><li>Se instala con el control, sin nada extra</li><li>Lo esencial para ver tu lista</li></ul>
+        <p><span class="soon">Muy pronto</span></p></div>
+      <div class="ad-col pro"><span class="tier">Premium · Hoy mismo</span>
+        <h3 style="margin:2px 0 4px">Desde tu celular, súper sencillo</h3>
+        <ul class="l"><li>La instalas desde tu celular, paso a paso</li><li>Te guiamos por WhatsApp</li><li>7 días gratis</li></ul>
+        <a class="btn wa" data-wa="Hola, quiero instalar Everse en mi Smart TV (Samsung o LG)." href="#contacto" aria-disabled="true">Quiero instalarla en mi TV</a></div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="center"><span class="kick">WhatsApp</span><h2>¿Dudas? Escríbenos</h2></div>
+    <div class="two">
+      <div class="box"><h3>Información de la app</h3><p>Instalación, Smart TV, PC o tu cuenta.</p>
+        <a class="btn wa" data-wa="Hola, quiero información de la app Everse." href="#contacto" aria-disabled="true">Abrir WhatsApp</a></div>
+      <div class="box"><h3>Everse Premium</h3><p>Varias listas, perfiles, Smart TV y PC.</p>
+        <a class="btn wa" data-wa="Hola, quiero Everse Premium." href="#contacto" aria-disabled="true">Abrir WhatsApp</a></div>
+    </div>
+    <p id="wa-off" hidden class="center">El WhatsApp no está disponible en este momento.</p>
+  </section>
+
+  <section id="apps">
+    <div class="center"><span class="kick">Nuestras apps</span><h2>Conoce nuestras otras apps</h2></div>
+    <div class="two">
+      <a class="box applink" href="../kino/"><div class="app"><img src="../kino/kinoverse.png" alt=""><div><h3>Kinoverse</h3><p>Tu servidor Emby o Jellyfin con interfaz de cine.</p></div></div><span class="go">Ver Kinoverse →</span></a>
+      <a class="box applink" href="../shoganyam/"><div class="app"><img src="../kino/shoganyam.png" alt=""><div><h3>Shoganyam</h3><p>Lee tus libros con su propia banda sonora.</p></div></div><span class="go">Ver Shoganyam →</span></a>
+    </div>
+  </section>
+</main>
+<script>document.querySelectorAll('[data-wall]').forEach(function(w){ /* muro de pósters ilustrativos */ });</script>
+<footer>
+  <div class="wrap">
+    EverseTV · Nuestras apps son reproductores y herramientas: no venden, alojan ni incluyen películas, series ni canales.
+    · <a href="../privacidad/">Aviso de privacidad</a>
+  </div>
+</footer>
+<script src="../kino/mock.js?v=2"></script>
+<script src="../kino/site.js?v=1"></script>
+<script>document.querySelectorAll("[data-wall]").forEach(function(w){window.kinoWall(w,+w.getAttribute("data-wall"),13)});</script>
+</body>
+</html>
