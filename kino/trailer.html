@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tráiler</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#p,iframe{position:absolute;inset:0;width:100%;height:100%;border:0}</style>
+</head><body>
+<!-- Kinoverse: vista previa del tráiler (reproductor oficial de YouTube, sin sonido). La app la abre como ?v=<id>. -->
+<div id="p"></div>
+<script>
+(function () {
+  var v = (new URLSearchParams(location.search).get('v') || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 20);
+  var muted = new URLSearchParams(location.search).get('sound') !== '1';
+  if (!v) return;
+  function tell(s) { try { parent.postMessage({ kinoTrailer: s }, '*'); } catch (e) {} try { window.KinoTrailer && window.KinoTrailer.state(s); } catch (e) {} }
+  var t = document.createElement('script'); t.src = 'https://www.youtube.com/iframe_api'; document.head.appendChild(t);
+  window.onYouTubeIframeAPIReady = function () {
+    new YT.Player('p', { videoId: v, host: 'https://www.youtube-nocookie.com',
+      playerVars: { autoplay: 1, mute: muted ? 1 : 0, controls: 0, disablekb: 1, fs: 0, iv_load_policy: 3, modestbranding: 1, playsinline: 1, rel: 0, loop: 1, playlist: v },
+      events: {
+        onReady: function (e) { if (muted) e.target.mute(); e.target.playVideo(); },
+        onStateChange: function (e) { if (e.data === 1) tell('playing'); if (e.data === 0) tell('ended'); },
+        onError: function () { tell('error'); }
+      } });
+  };
+})();
+</script>
+</body></html>

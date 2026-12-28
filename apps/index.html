@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EverseTV · Everse, Kinoverse y Shoganyam</title>
+<meta name="description" content="EverseTV: nuestras apps. Everse (reproductor de listas IPTV), Kinoverse (reproductor para Emby y Jellyfin) y Shoganyam (lectura con música).">
+<link rel="canonical" href="https://eversetv.com/">
+<meta property="og:title" content="EverseTV · Nuestras apps">
+<meta property="og:description" content="Everse, Kinoverse y Shoganyam: elige una app y conoce todo lo que hace.">
+<meta property="og:url" content="https://eversetv.com/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#070A16">
+<link rel="icon" href="/kino/everse.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"EverseTV","alternateName":["Everse","Everse TV"],"url":"https://eversetv.com/"}</script>
+<link rel="stylesheet" href="/kino/page.css?v=2">
+<style>
+  .hub { min-height: calc(100vh - 140px); display: flex; flex-direction: column; justify-content: center; padding: 50px 0 30px; }
+  .hub h1 { font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1.05; margin: 10px 0 8px; text-align: center; }
+  .hub .sub { text-align: center; font-size: 1.15rem; max-width: 640px; margin: 0 auto; }
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 40px; }
+  .tile { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: var(--text);
+          border-radius: 26px; padding: 28px 24px 24px; min-height: 360px; border: 1px solid var(--line);
+          transition: transform .25s, box-shadow .25s, border-color .25s; }
+  .tile:hover, .tile:focus-visible { transform: translateY(-6px); box-shadow: 0 30px 60px rgba(0,0,0,.45); outline: none; }
+  .tile:focus-visible { border-color: #fff; }
+  .tile img { width: 88px; height: 88px; object-fit: contain; border-radius: 22px; background: rgba(255,255,255,.07); padding: 6px; }
+  .tile.ev img { width: auto; max-width: 200px; height: 88px; padding: 6px 12px; }
+  .tile h2 { font-size: 1.8rem; margin: 8px 0 0; }
+  .tile .k { font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+  .tile p { margin: 0; color: rgba(238,241,255,.82); }
+  .tile ul { list-style: none; padding: 0; margin: 6px 0 0; color: rgba(238,241,255,.82); font-size: .95rem; }
+  .tile li { padding: 3px 0 3px 22px; position: relative; } .tile li::before { content: "✓"; position: absolute; left: 0; font-weight: 900; }
+  .tile .go { margin-top: auto; font-weight: 800; display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 14px;
+              background: rgba(255,255,255,.12); align-self: flex-start; }
+  .tile.ev { background: linear-gradient(160deg, rgba(71,224,90,.32), #0b1a14 65%); } .tile.ev .k, .tile.ev li::before { color: #7BE52F; }
+  .tile.kv { background: linear-gradient(160deg, rgba(124,92,255,.38), #0e1028 65%); } .tile.kv .k, .tile.kv li::before { color: #2EE6C5; }
+  .tile.sh { background: linear-gradient(160deg, rgba(233,196,106,.30), #15123a 65%); } .tile.sh .k, .tile.sh li::before { color: #E9C46A; }
+  .note { text-align: center; margin-top: 28px; font-size: .92rem; }
+  @media (max-width: 960px) { .tiles { grid-template-columns: 1fr; } .tile { min-height: 0; } }
+</style>
+</head>
+<body>
+<main class="wrap hub">
+  <span class="kick" style="text-align:center">EverseTV</span>
+  <h1>Nuestras <span class="grad">apps</span></h1>
+  <p class="sub">Toca una app para ver todo lo que hace, cómo instalarla y qué incluye gratis y Premium.</p>
+  <div class="tiles">
+    <a class="tile ev" href="/everse/">
+      <img src="/kino/everse.png" alt="">
+      <span class="k">TV en vivo · IPTV</span>
+      <h2>Everse</h2>
+      <p>Reproductor de listas IPTV: canales en vivo con guía, películas y series de tu propia lista.</p>
+      <ul><li>Celular, Android TV y Fire TV</li><li>Smart TV Samsung, LG y PC</li></ul>
+      <span class="go">Ver Everse →</span>
+    </a>
+    <a class="tile kv" href="/kino/">
+      <img src="/kino/kinoverse.png" alt="">
+      <span class="k">Cine en casa · Emby · Jellyfin</span>
+      <h2>Kinoverse</h2>
+      <p>Tu servidor Emby o Jellyfin y tus listas IPTV con interfaz de cine, perfiles y Top 10.</p>
+      <ul><li>Celular, Android TV y Fire TV</li><li>7 días gratis de Premium</li></ul>
+      <span class="go">Ver Kinoverse →</span>
+    </a>
+    <a class="tile sh" href="/shoganyam/">
+      <img src="/kino/shoganyam.png" alt="">
+      <span class="k">Lectura · música</span>
+      <h2>Shoganyam</h2>
+      <p>Lee tus libros con su propia banda sonora, escribe el tuyo y conversa con otros lectores.</p>
+      <ul><li>Celular, tableta y computadora</li><li>Gratis para leer</li></ul>
+      <span class="go">Ver Shoganyam →</span>
+    </a>
+  </div>
+  <p class="note">Nuestras apps son reproductores y herramientas: no venden, alojan ni incluyen películas, series ni canales. · <a href="/privacidad/">Aviso de privacidad</a> · <a href="/descargar/">Descargas</a></p>
+</main>
+</body>
+</html>

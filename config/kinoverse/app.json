@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "publishedAt": "2026-12-06T05:00:00Z",
+  "minAppVersionCode": 1,
+  "brand": {
+    "appName": "Kinoverse",
+    "logo": {
+      "variant": "asset",
+      "url": "https://ositovela-a11y.github.io/EmbyVerseTV/config/assets/kinoverse-mark.png"
+    },
+    "tagline": "Tu universo de cine, en todas tus pantallas"
+  },
+  "theme": {
+    "palette": {
+      "primary": "#5B8CF5",
+      "secondary": "#3ED3E0",
+      "accent": "#3ED3E0",
+      "background": "#050A18",
+      "surface": "#0C1528",
+      "surfaceVariant": "#14213D",
+      "onBackground": "#EEF4FF",
+      "onSurface": "#DDE3F7",
+      "textSecondary": "#8FA0C2",
+      "onPrimary": "#FFFFFF",
+      "buttonBackground": "#5B8CF5",
+      "buttonText": "#FFFFFF",
+      "focusRing": "#5FE0EA",
+      "error": "#FF5A6E"
+    },
+    "background": {
+      "style": "nebula",
+      "gradientStart": "#070A16",
+      "gradientEnd": "#161040"
+    },
+    "typography": {
+      "family": "poppins",
+      "scale": 1
+    },
+    "shape": {
+      "cardRadius": 14,
+      "buttonRadius": 24,
+      "bannerRadius": 20
+    },
+    "spacing": {
+      "screenPadding": 20,
+      "sectionGap": 26,
+      "cardGap": 12
+    },
+    "glow": {
+      "enabled": true,
+      "intensity": 0.35
+    },
+    "buttonStyle": "filled",
+    "navigation": {
+      "style": "bottom_bar",
+      "showLabels": true
+    }
+  },
+  "themes": [
+    {
+      "id": "kinoverse",
+      "name": "Kinoverse",
+      "palette": {}
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "palette": {
+        "primary": "#2EE6C5",
+        "accent": "#7C5CFF",
+        "buttonBackground": "#2EE6C5",
+        "buttonText": "#04110A",
+        "onPrimary": "#04110A",
+        "focusRing": "#7C5CFF"
+      }
+    },
+    {
+      "id": "midnight",
+      "name": "Medianoche",
+      "palette": {
+        "background": "#000000",
+        "surface": "#0B0F17",
+        "surfaceVariant": "#151B26"
+      }
+    }
+  ],
+  "userCustomization": {
+    "allowThemeSelection": true,
+    "allowAccentColor": true,
+    "accentChoices": [
+      "#7BE52F",
+      "#22D3EE",
+      "#1E6BFF",
+      "#A855F7",
+      "#F59E0B",
+      "#F43F5E"
+    ],
+    "allowCardSize": true,
+    "allowHideSections": true,
+    "allowReorderSections": true,
+    "lockedSections": [
+      "hero"
+    ]
+  },
+  "home": {
+    "sections": [
+      {
+        "id": "hero",
+        "type": "hero_banner",
+        "enabled": true,
+        "title": "Destacado",
+        "layout": "hero",
+        "card": {
+          "aspect": "landscape",
+          "size": "l"
+        },
+        "maxItems": 5
+      },
+      {
+        "id": "promos",
+        "type": "promo_banners",
+        "enabled": true,
+        "title": "Novedades EmbyVerse",
+        "layout": "carousel",
+        "card": {
+          "aspect": "landscape",
+          "size": "m"
+        },
+        "maxItems": 6
+      },
+      {
+        "id": "continue",
+        "type": "continue_watching",
+        "enabled": true,
+        "title": "Continuar viendo",
+        "layout": "carousel",
+        "card": {
+          "aspect": "landscape",
+          "size": "m"
+        },
+        "maxItems": 20
+      },
+      {
+        "id": "live",
+        "type": "live_tv",
+        "enabled": true,
+        "title": "TV EN VIVO",
+        "subtitle": "Canales de tus fuentes",
+        "layout": "carousel",
+        "card": {
+          "aspect": "landscape",
+          "size": "s"
+        },
+        "maxItems": 30
+      },
+      {
+        "id": "movies",
+        "type": "movies",
+        "enabled": true,
+        "title": "PELÍCULAS",
+        "layout": "carousel",
+        "card": {
+          "aspect": "poster",
+          "size": "m"
+        },
+        "maxItems": 30
+      },
+      {
+        "id": "series",
+        "type": "series",
+        "enabled": true,
+        "title": "SERIES",
+        "layout": "carousel",
+        "card": {
+          "aspect": "poster",
+          "size": "m"
+        },
+        "maxItems": 30
+      },
+      {
+        "id": "new",
+        "type": "recently_added",
+        "enabled": true,
+        "title": "Novedades",
+        "subtitle": "Lo último añadido",
+        "layout": "carousel",
+        "card": {
+          "aspect": "poster",
+          "size": "m"
+        },
+        "maxItems": 20
+      },
+      {
+        "id": "favorites",
+        "type": "favorites",
+        "enabled": true,
+        "title": "Favoritos",
+        "layout": "carousel",
+        "card": {
+          "aspect": "poster",
+          "size": "m"
+        },
+        "maxItems": 30
+      },
+      {
+        "id": "recommended",
+        "type": "recommended",
+        "enabled": true,
+        "title": "Recomendado para ti",
+        "layout": "grid",
+        "card": {
+          "aspect": "poster",
+          "size": "s"
+        },
+        "maxItems": 12
+      },
+      {
+        "id": "sagas",
+        "type": "sagas",
+        "enabled": true,
+        "title": "Sagas",
+        "layout": "carousel",
+        "card": {
+          "aspect": "poster",
+          "size": "m"
+        },
+        "maxItems": 20
+      }
+    ]
+  },
+  "banners": [
+    {
+      "id": "welcome",
+      "placement": "hero",
+      "title": "Bienvenido a Kinoverse",
+      "subtitle": "Agrega tu lista y míralo en todas tus pantallas.",
+      "imageUrl": null,
+      "action": {
+        "route": "sources"
+      },
+      "startsAt": null,
+      "endsAt": null
+    }
+  ],
+  "texts": {
+    "home.greeting": "Hola",
+    "home.emptySources": "Agrega tu lista para empezar: con usuario y contraseña de tu servicio, o con un enlace M3U.",
+    "season": "off",
+    "login.otherServer": "1",
+    "login.m3u": "1",
+    "kino.prices": "Mensual: MXN 35 · Anual: MXN 299 (ahorras más de 3 meses)",
+    "style.default": "style_cine_rojo",
+    "style.brandColors": "1"
+  },
+  "messages": []
+}

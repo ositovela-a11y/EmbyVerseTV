@@ -1,0 +1,72 @@
+{
+ "apps": {
+  "EmbyVerse-allinone.apk": {
+   "versionCode": 54,
+   "versionName": "1.15.26.1",
+   "path": "apk/EmbyVerse-allinone.apk?v=54",
+   "notes": {
+    "es": [
+     "Pel\u00edculas y series que dec\u00edan \u00abno se puede reproducir este formato\u00bb: ahora se abren solas con un segundo reproductor incluido en la app.",
+     "Un video da\u00f1ado ya no hace que los dem\u00e1s dejen de abrir.",
+     "Si el proveedor est\u00e1 ocupado o cambi\u00f3 el archivo, la app espera y prueba otras formas antes de avisar."
+    ],
+    "en": [
+     "Movies and series that said \u201ccan't play this format\u201d now open automatically with a second player built into the app.",
+     "One damaged video no longer stops the others from opening.",
+     "If the provider is busy or changed the file, the app waits and tries other ways first."
+    ]
+   }
+  },
+  "EmbyVerse-planetatv.apk": {
+   "versionCode": 54,
+   "versionName": "1.15.26.1",
+   "path": "apk/EmbyVerse-planetatv.apk?v=54",
+   "notes": {
+    "es": [
+     "Pel\u00edculas y series que dec\u00edan \u00abno se puede reproducir este formato\u00bb: ahora se abren solas con un segundo reproductor incluido en la app.",
+     "Un video da\u00f1ado ya no hace que los dem\u00e1s dejen de abrir.",
+     "Si el proveedor est\u00e1 ocupado o cambi\u00f3 el archivo, la app espera y prueba otras formas antes de avisar."
+    ],
+    "en": [
+     "Movies and series that said \u201ccan't play this format\u201d now open automatically with a second player built into the app.",
+     "One damaged video no longer stops the others from opening.",
+     "If the provider is busy or changed the file, the app waits and tries other ways first."
+    ]
+   }
+  },
+  "EmbyVerse-streampro.apk": {
+   "versionCode": 54,
+   "versionName": "1.15.26.1",
+   "path": "apk/EmbyVerse-streampro.apk?v=54",
+   "notes": {
+    "es": [
+     "Pel\u00edculas y series que dec\u00edan \u00abno se puede reproducir este formato\u00bb: ahora se abren solas con un segundo reproductor incluido en la app.",
+     "Un video da\u00f1ado ya no hace que los dem\u00e1s dejen de abrir.",
+     "Si el proveedor est\u00e1 ocupado o cambi\u00f3 el archivo, la app espera y prueba otras formas antes de avisar."
+    ],
+    "en": [
+     "Movies and series that said \u201ccan't play this format\u201d now open automatically with a second player built into the app.",
+     "One damaged video no longer stops the others from opening.",
+     "If the provider is busy or changed the file, the app waits and tries other ways first."
+    ]
+   }
+  },
+  "EmbyVerse.apk": {
+   "versionCode": 73,
+   "versionName": "1.15.44.2",
+   "path": "apk/EmbyVerse.apk?v=73",
+   "notes": {
+    "es": [
+     "Pel\u00edculas y series que dec\u00edan \u00abno se puede reproducir este formato\u00bb: ahora se abren solas con un segundo reproductor incluido en la app.",
+     "Un video da\u00f1ado ya no hace que los dem\u00e1s dejen de abrir.",
+     "Si el proveedor est\u00e1 ocupado o cambi\u00f3 el archivo, la app espera y prueba otras formas antes de avisar."
+    ],
+    "en": [
+     "Movies and series that said \u201ccan't play this format\u201d now open automatically with a second player built into the app.",
+     "One damaged video no longer stops the others from opening.",
+     "If the provider is busy or changed the file, the app waits and tries other ways first."
+    ]
+   }
+  }
+ }
+}

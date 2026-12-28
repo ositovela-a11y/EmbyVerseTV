@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EmbyVerse para TV Samsung</title>
+<meta name="description" content="Descarga el archivo de EmbyVerse para tu TV Samsung y mira cómo instalarlo desde tu celular o tablet Android.">
+<link rel="icon" href="../icon-192.png">
+<style>
+  :root { --bg: #02050C; --card: #0A1322; --line: rgba(143,163,191,.18); --text: #EEF4FF; --muted: #A9B8CC; --green: #7BE52F; --cyan: #22D3EE; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 28px 16px 64px; }
+  h1 { font-size: clamp(1.7rem, 6vw, 2.5rem); line-height: 1.15; margin: 0 0 6px; }
+  h2 { font-size: 1.2rem; margin: 0 0 12px; }
+  p { color: var(--muted); margin: 6px 0; }
+  b { color: var(--text); }
+  .lead { font-size: 1.05rem; }
+  .pick { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 22px 0 8px; }
+  .pick button { all: unset; cursor: pointer; text-align: center; background: var(--card); border: 2px solid var(--line); border-radius: 16px; padding: 16px 10px; font-weight: 700; font-size: 1.1rem; }
+  .pick button small { display: block; font-weight: 400; color: var(--muted); font-size: .85rem; margin-top: 2px; }
+  .pick button[aria-pressed="true"] { border-color: var(--green); box-shadow: 0 0 0 3px rgba(123,229,47,.15); }
+  .pick button:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+  .label { font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-top: 18px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; margin-top: 16px; }
+  ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 0; }
+  ol.steps > li { counter-increment: s; position: relative; padding: 10px 0 10px 46px; border-bottom: 1px solid var(--line); }
+  ol.steps > li:last-child { border-bottom: 0; }
+  ol.steps > li::before { content: counter(s); position: absolute; left: 0; top: 8px; width: 32px; height: 32px; border-radius: 50%; background: var(--green); color: #04110A; font-weight: 800; display: grid; place-items: center; }
+  .where { display: inline-block; font-size: .75rem; font-weight: 700; padding: 1px 8px; border-radius: 99px; margin-right: 6px; vertical-align: 1px; }
+  .tv { background: rgba(34,211,238,.15); color: var(--cyan); } .ph { background: rgba(123,229,47,.15); color: var(--green); }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; background: var(--green); color: #04110A; font-weight: 800; border-radius: 12px; padding: 11px 16px; }
+  .btn.alt { background: transparent; color: var(--text); border: 1px solid var(--line); font-weight: 600; }
+  .note { border-left: 3px solid var(--cyan); padding: 4px 0 4px 12px; margin-top: 14px; }
+  .qr { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+  .qr canvas, .qr img { background: #fff; padding: 10px; border-radius: 12px; width: 160px; height: 160px; image-rendering: pixelated; }
+  .hide { display: none !important; }
+  footer { margin-top: 34px; font-size: .85rem; } footer a { color: var(--muted); }
+  @media (max-width: 520px) { .pick button { padding: 14px 6px; font-size: 1rem; } .card { padding: 16px; } }
+  .logo { display: block; width: 180px; margin: 0 auto 10px; }
+  h1 { text-align: center; } .lead { text-align: center; }
+  .btn { border: 0; cursor: pointer; font: inherit; font-weight: 800; justify-content: center; } .btn.alt { font-weight: 600; }
+  .btn.big { width: 100%; font-size: 1.2rem; padding: 17px 16px; margin-top: 14px; }
+  .url { word-break: break-all; color: var(--text); font-weight: 700; }
+  .vid { max-width: 380px; margin: 14px auto 0; } .vid video { width: 100%; display: block; border-radius: 14px; background: #000; aspect-ratio: 9/16; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo.webp" alt="EmbyVerse" width="768" height="709" style="height:auto">
+  <h1>EmbyVerse para TV Samsung</h1>
+  <p class="lead">Descarga el archivo en tu celular o tablet Android e instálalo con Apps2Samsung.</p>
+
+  <section class="card">
+    <a class="btn big" id="bajar" href="../tv/EmbyVerse-Samsung.wgt" download="EmbyVerse-Samsung.wgt">Descargar archivo</a>
+    <p>EmbyVerse-Samsung.wgt · 1.2 MB. <b>No lo abras</b> al terminar: Android no sabe abrirlo, y es normal.</p>
+    <div class="btns"><button class="btn alt" id="copiar" type="button">Copiar enlace del archivo</button><a class="btn alt" href="https://github.com/Apps2Samsung/Apps2Samsung/releases/latest" rel="noopener">Descargar Apps2Samsung</a></div>
+    <p class="url hide" id="enlace"></p>
+  </section>
+
+  <section class="card">
+    <h2>Cómo instalarlo</h2>
+    <ol class="steps">
+      <li><span class="where tv">TV</span>Solo la primera vez: entra a <b>Apps</b>, escribe <b>1 2 3 4 5</b> con el control, pon <b>Developer mode</b> en <b>ON</b> y escribe la <b>IP de tu celular o tablet</b>. <b>Apaga y prende la TV</b>.</li>
+      <li><span class="where ph">Celular</span>Conéctalo al <b>mismo Wi-Fi</b> que la TV. Abre <b>Apps2Samsung</b> y elige tu TV.</li>
+      <li><span class="where ph">Celular</span>Toca <b>WGT / TPK</b> y en <b>Descargas</b> elige <b>EmbyVerse-Samsung.wgt</b>.</li>
+      <li><span class="where ph">Celular</span>Instala. La primera vez te pide una <b>cuenta Samsung</b> (gratis).</li>
+      <li><span class="where tv">TV</span>¡Listo! Está en <b>Apps</b>. Si pide activación, mándale el código a tu proveedor.</li>
+    </ol>
+  </section>
+
+  <section class="card" id="video">
+    <h2>Míralo en video</h2>
+    <div class="vid">
+      <button class="btn big" id="voz" type="button" style="margin:0 0 12px">▶ Ver con voz</button>
+      <video id="v" src="video.mp4" poster="portada.jpg" controls playsinline preload="metadata"></video>
+    </div>
+    <p>La voz es la de tu celular: sube el volumen. Si no se oye, el video trae los pasos escritos.</p>
+  </section>
+
+  <footer><a href="../instalar/?tv=samsung">Más formas de instalar</a> · <a href="../privacidad/">Aviso de privacidad</a></footer>
+</main>
+<script>
+(function () {
+  var $ = function (i) { return document.getElementById(i); };
+  var url = new URL($('bajar').getAttribute('href'), location.href).href;
+  $('copiar').addEventListener('click', function () {
+    var b = this, ok = function () { b.textContent = 'Enlace copiado'; }, no = function () { $('enlace').textContent = url; $('enlace').classList.remove('hide'); };
+    try { navigator.clipboard.writeText(url).then(ok, no); } catch (e) { no(); }
+  });
+  // Narración: la dice el celular (voz en español del sistema). El video espera si la voz va atrasada.
+  // [segundo inicial, segundo final, texto]
+  var VOZ = [[0, 5, "Te explico cómo instalar EmbyVerse en tu tele Samsung, desde tu celular o tablet Android. Los dos deben estar en el mismo Wi-Fi."],
+    [5, 9, "Si buscas EmbyVerse en Apps dos Samsung, no va a salir."],
+    [9, 14, "Es normal. Primero hay que agregarla, y eso se hace desde la app EmbyVerse."],
+    [14, 18, "Paso uno. Abre EmbyVerse en tu celular o tablet."],
+    [18, 22.4, "Entra a Ajustes, y toca: Instalar en TV Samsung o LG."],
+    [22.4, 26, "Arriba, elige TV Samsung."],
+    [26, 30.2, "Paso dos. Toca el botón tres: Agregar a Apps dos Samsung."],
+    [30.2, 34.8, "Se abre la otra app. Ahí toca Añadir."],
+    [34.8, 38, "Después, regresa a EmbyVerse."],
+    [38, 42.2, "Paso tres. Toca el botón cuatro: Instalar en la TV."],
+    [42.2, 45.8, "Elige tu tele, y toca Instalar."],
+    [45.8, 49.6, "La primera vez te pide una cuenta Samsung. Es gratis."],
+    [49.6, 56, "Espera a que termine. No apagues la tele ni salgas de la app."],
+    [56, 62, "¿Se te complica? Entra a everse te uve punto com, diagonal samsung, y descarga el archivo. No lo abras."],
+    [62, 66.5, "Regresa a Apps dos Samsung, y toca W G T, T P K."],
+    [66.5, 70.2, "En Descargas, elige el archivo EmbyVerse Samsung."],
+    [70.2, 76, "Y espera a que diga que terminó."],
+    [76, 85, "Si no encuentra tu tele: entra a Apps en la tele y escribe uno, dos, tres, cuatro, cinco. Enciende Developer mode, escribe la I P de tu celular o tablet, y apaga y prende la tele."],
+    [85, 89.5, "¡Listo! EmbyVerse ya está en Apps. Entra con tu usuario y contraseña."],
+    [89.5, 94, "Si te pide activación, mándale el código a tu proveedor."]];
+  var v = $('v'), b = $('voz'), S = window.speechSynthesis, run = 0, on = false, u = null;
+  function voice() {
+    var l = (S.getVoices() || []).filter(function (x) { return /^es/i.test(x.lang); });
+    var pick = function (r) { return l.filter(function (x) { return r.test(x.lang); })[0]; };
+    return pick(/^es[-_]MX/i) || pick(/^es[-_](US|419)/i) || l[0] || null;
+  }
+  function stop(end) { if (!on) return; on = false; run++; S.cancel(); v.pause(); v.muted = false; b.textContent = end ? '↻ Ver otra vez con voz' : '▶ Ver con voz'; }
+  function seg(i, id) {
+    if (id !== run) return;
+    if (i >= VOZ.length) return stop(true);
+    var s = VOZ[i], said = false, seen = false, vo = voice();
+    var next = function () { if (id === run && said && seen) { clearTimeout(limit); seg(i + 1, id); } };
+    var done = function () { if (!said) { said = true; next(); } };
+    // Si el celular no avisa que terminó de hablar, se sigue de todos modos.
+    var limit = setTimeout(done, 4000 + s[2].length * 130);
+    u = new SpeechSynthesisUtterance(s[2]); u.lang = vo ? vo.lang.replace('_', '-') : 'es-MX'; if (vo) u.voice = vo;
+    u.onend = done; u.onerror = done; S.speak(u);
+    if (Math.abs(v.currentTime - s[0]) > 0.4) v.currentTime = s[0];
+    v.play().catch(function () {});
+    (function tick() {
+      if (id !== run || seen) return;
+      if (v.currentTime >= s[1] - 0.08 || v.ended) { seen = true; if (!said) v.pause(); next(); } else setTimeout(tick, 40);
+    })();
+  }
+  if (!S || !window.SpeechSynthesisUtterance) b.classList.add('hide');
+  else {
+    S.getVoices();
+    b.addEventListener('click', function () {
+      if (on) return stop(false);
+      S.cancel(); on = true; run++; v.muted = true; v.currentTime = 0; b.textContent = '■ Detener'; seg(0, run);
+    });
+    window.addEventListener('pagehide', function () { stop(false); });
+  }
+})();
+</script>
+</body>
+</html>
